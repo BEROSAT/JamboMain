@@ -32,7 +32,7 @@
   "name":"FRYCOMS TV",
   "number":"12",
   "description": "FryComs TV est une Television d’information générale qui émet à partir de Kalemie, Province du Tanganyika, en République démocratique du Congo. FryComs TV, la télé du contenu",
-  "live_url": "http://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8",
+  "live_url": "https://ip-pro.berosat.live/hls/live/FRYCOMS-TV/index.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQ5Xw",
   "categorie":"GENERALISTE"
   },
@@ -155,11 +155,11 @@
   },
   "17":{
   "id":"18",
-  "name":"CENTRAL-VOICE TV",
+  "name":"RT MWANGAZA",
   "number":"26",
-  "description": "Central Voice Television is a broadcasting channel from Zambia",
-  "live_url": "http://ip-pro.berosat.live/hls/live/CENTRAL-VOICE/index.m3u8",
-  "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQxXw",
+  "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
+  "live_url": "https://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfMTAwOTQwNzE4X29sNVNE",
   "categorie":"GENERALISTE"
   }
 }
