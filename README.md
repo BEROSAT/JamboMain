@@ -68,7 +68,7 @@
   "name":"INFO+ HD",
   "number":"16",
   "description": "infos Plus Magazine télévision, est une chaîne généraliste émettant en République Démocratique du Congo, Elle diffuse des émissions de divertissement, des séries, des films, des documentaires, des informations ainsi que des programmes pour les enfants. Avec des contenus de qualité et des animateurs charismatiques",
-  "live_url": "http://ip-pro.berosat.live/hls/live/INFOS-PLUS/index.m3u8",
+  "live_url": "https://ip-pro.berosat.live/hls/live/INFOS-PLUS/index.m3u8",
   "thumbnail":"https://od.lk/thumb/NDZfOTU1MDk4MzRf",
   "categorie":"GENERALISTE"
   },
@@ -77,7 +77,7 @@
   "name":"ANTENNE A",
   "number":"17",
   "description": "Antenne A télévision est une chaîne thématique émettant en République Démocratique du Congo",
-  "live_url": "https://stream.berosat.live/hls/antenne-a-stream/antenne-a-stream.m3u8",
+  "live_url": "https://ip-pro.berosat.live/hls/live/ANTENNE-A/index.m3u8",
   "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDM5Xw",
   "categorie":"GENERALISTE"
   },
@@ -101,11 +101,11 @@
   },
   "11":{
   "id":"12",
-  "name":"NGUYA TV",
+  "name":"SAINT-MARTIN TV",
   "number":"20",
-  "description": "Nguya Aigle est une chaine de Television généralaliste qui émet à partir de Kinshasa, en République démocratique du Congo.",
-  "live_url": "https://stream.berosat.live/hls/nguya-aigle/nguya-aigle.m3u8",
-  "thumbnail":"https://od.lk/thumb/M18zMzM0NTU0MDJfeE5Icks",
+  "description": "Saint Martin est une chaîne de télévision privée basée en Haiti.",
+  "live_url": "https://ip-pro.berosat.live/hls/live/SM-TV/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfOTkxOTMzMzFfdjNjMEk",
   "categorie":"GENERALISTE"
   },
   "12":{
