@@ -128,11 +128,11 @@
   },
   "14":{
   "id":"15",
-  "name":"AFRI TV",
+  "name":"SAFINA TV",
   "number":"23",
-  "description": "Pro FM television la Fréquence de pro par le Pro, Nous sommes une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
-  "live_url": "https://stream.berosat.live/hls/afri-tv/afri-tv.m3u8",
-  "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDM2Xw",
+  "description": "Safina television est une chaîne généraliste émettant depuis la commune de Fungurume en Republique Democratique du Congo",
+  "live_url": "https://ip-pro.berosat.live/hls/live/SAFINA-TV/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/M18zMzA5NDg3OTFf",
   "categorie":"GENERALISTE"
   },
   "15":{
