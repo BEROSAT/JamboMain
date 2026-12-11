@@ -56,11 +56,11 @@
   },
   "6":{
   "id":"7",
-  "name":"LAPANA TV",
+  "name":"INTELLO + AFRIK TV",
   "number":"15",
-  "description": "Lapana tv, est une chaîne généraliste et nous émettons depuis la ville de Kinshasa en République démocratique du Congo . Nous sommes un média centré sur les actualités politiques et culturelles. Nous organisons des reportages dans le seul but d informer, divertir et former la masse. Vos suggestions et remarques au numéro +243893616911",
-  "live_url": "https://stream.berosat.live/hls/lapana-tv/lapana-tv.m3u8",
-  "thumbnail":"https://od.lk/s/NDNfNDcyODEzMjNf/Lapana.jpg",
+  "description": "Intello Plus Afrik TV, est une chaîne télévision de divertissement et à l’information. Grâce à ses programmes variés, diffusés en direct ou disponibles en replay",
+  "live_url": "https://stream.berosat.live/hls/intello-plus/intello-plus.m3u8",
+  "thumbnail":"https://od.lk/s/NzZfMTIyMTk3OTk5Xw/intelloAfrika.jpg",
   "categorie":"GENERALISTE"
   },
   "7":{
