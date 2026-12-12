@@ -47,11 +47,11 @@
   },
   "5":{
   "id":"6",
-  "name":"MOBA-VISION",
+  "name":"KIN-DIRECT TV",
   "number":"14",
-  "description": "Moba Vision TV est une Television généraliste depuis la République démocratique du Congo.",
-  "live_url": "https://stream.berosat.live/hls/moba-vision/moba-vision.m3u8",
-  "thumbnail":"https://od.lk/thumb/M18zMzA5NDg0MjVf",
+  "description": "KIN DIRECT TV est une chaîne de télévision caummunautaire émettant à partir de Kinshasa en République démocratique du Congo axée sur l'éducation, la paix, l'agro-élevage,, et l'encadrement des filles mères ainsi que des autochtones des zones minières",
+  "live_url": "https://stream.berosat.live/hls/kin-direct/kin-direct.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfMTAwOTQwNzE2XzRFYWhy",
   "categorie":"GENERALISTE"
   },
   "6":{
@@ -146,15 +146,24 @@
   },
   "16":{
   "id":"17",
-  "name":"TV LA CAPITALE",
+  "name":"HK6 TV",
   "number":"25",
-  "description": "TV La Capitale la chaîne est la chaîne d'information des régions de la côte d'ivoire basée a Yamoussoukro",
-  "live_url": "https://stream.tvlacapitale.best/hls/tvlacapitale/index.m3u8",
-  "thumbnail":"https://od.lk/thumb/NzNfMTM1MDQyMDQwXw",
+  "description": "HK6 TV & Radio est une chaîne généraliste basée à Lubumbashi, dans la province du Haut-Katanga, en République démocratique du Congo. Elle propose une programmation diversifiée destinée à informer, divertir, éduquer et accompagner son public au quotidien. À travers ses contenus télévisuels et radiophoniques, HK6 TV & Radio couvre notamment l’actualité, la politique, la société, la culture, le sport, la musique, l’économie et les faits de société. Ancrée dans la réalité locale tout en restant ouverte sur l’actualité nationale et internationale, la chaîne s’attache à offrir une information de proximité, des émissions de qualité et des programmes répondant aux attentes de son audience. HK6 TV, la chaîne au-delà de l'imagination!",
+  "live_url": "https://ip-pro.berosat.live/hls/live/HK6-TV/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/NzNfMTQ4MDQyMzcyX2NrdWNF",
   "categorie":"GENERALISTE"
   },
   "17":{
   "id":"18",
+  "name":"RT MWANGAZA",
+  "number":"26",
+  "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
+  "live_url": "https://ip-pro.berosat.live/hls/live/MWANGAZA/index.m3u8",
+  "thumbnail":"https://od.lk/thumb/NDZfMTAwOTQwNzE4X29sNVNE",
+  "categorie":"GENERALISTE"
+  },
+  "18":{
+  "id":"19",
   "name":"RT MWANGAZA",
   "number":"26",
   "description": "RT Mwangaza télévision est la première chaine thématique privee émettant depuis Haut-Katanga / Lubumbashi en République Démocratique du Congo",
